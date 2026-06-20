@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Maruf Mohammadi 👋
 
-<!--
-**marufmohammadi/marufmohammadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Vibe Coder & Future SaaS Founder
 
-Here are some ideas to get you started:
+I love turning ideas into real products through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 💻 Passionate about coding
+- 🚀 Building SaaS Products
+- 🤖 Creating AI Tools
+- 📱 Mobile App Development
+- 🌱 Always learning new technologies
+
+## Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- Firebase
+- Supabase
+- Git & GitHub
+- AI Studio
+- Gemini API
+
+## Current Goals
+
+- Launch SaaS Products
+- Publish Mobile Apps
+- Build AI Tools
+- Create a Technology Startup
+
+## Fun Fact
+
+I enjoy vibe coding and transforming ideas into real products.
